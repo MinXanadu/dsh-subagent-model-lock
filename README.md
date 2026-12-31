@@ -1,4 +1,4 @@
-![强制子智能体模型 · 多条分支，一个模型](docs/hero.svg)
+![强制子智能体模型 · 多条分支，一个模型](docs/hero.zh.svg)
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 **主智能体照常工作。每个子智能体都用你指定的模型。**
 
-[下载插件](../../releases/latest)　 ·　 [快速开始](#快速开始)　 ·　 [常见问题](#常见问题)
+[下载插件](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest)　 ·　 [快速开始](#快速开始)　 ·　 [常见问题](#常见问题)
 
 </div>
 
@@ -26,7 +26,12 @@
 适用版本：`DSH ^0.4.1-alpha.1`。需要启用内置的「子智能体」插件。
 
 1. **指定模型**　在 **插件 → 子智能体** 中选择「子智能体默认模型」，不要使用继承选项。关闭「允许 Agent 为子智能体选择模型」。
-2. **安装插件**　在 [Releases](../../releases/latest) 下载文件名以 `dsh-subagent-model-lock-` 开头的 ZIP，解压到长期保留的位置。在 DSH 的 **插件 → 添加插件** 中选择包含 `package.json` 的目录，确认启用。无需手动构建。
+2. **安装插件**　在 **插件 → 添加插件** 中粘贴下方 GitHub 仓库地址，确认安装并启用。也可从 [Releases](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest) 下载插件 ZIP，解压到长期保留的位置，改为输入包含 `package.json` 的目录的绝对路径。
+
+   ```text
+   https://github.com/MinXanadu/dsh-subagent-model-lock
+   ```
+
 3. **按需锁定推理等级**　打开 **插件 → 强制子智能体模型**，核对服务商和模型。保留「不强制（仅锁定模型）」或选择模型支持的等级。选择后自动保存。
 
 **试一下：** 新建会话，发送下面的指令，然后打开子智能体会话核对模型。

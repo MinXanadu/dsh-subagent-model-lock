@@ -8,7 +8,7 @@
 
 **Pin every subagent to one model without changing the main agent.**
 
-[Download](../../releases/latest)　 ·　 [Quick start](#quick-start)　 ·　 [Troubleshooting](#troubleshooting)
+[Download](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest)　 ·　 [Quick start](#quick-start)　 ·　 [Troubleshooting](#troubleshooting)
 
 </div>
 
@@ -25,9 +25,14 @@ A community plugin for **DeepSeek Harness (DSH)**. Plan with model A, then use m
 
 Requires `DSH ^0.4.1-alpha.1` and the built-in **Subagent** plugin.
 
-1. **Choose a model.** Under **Plugins → Subagent**, set **Default Subagent model** to a specific model, not “Same as parent agent”. Turn off agent model selection.
-2. **Install the plugin.** Download the `dsh-subagent-model-lock-` ZIP from [Releases](../../releases/latest). Extract it to a permanent folder. In **Plugins → Add plugin**, select the folder containing `package.json` and confirm the plugin is enabled. No build step is needed.
-3. **Optionally pin reasoning effort.** Open **Plugins → Subagent model lock** and check the provider and model. Leave **No lock (model only)** selected or pick a supported level. Changes save automatically.
+1. **Choose a model.** Under **Plugins → Subagent**, set **Default Subagent model** to a specific model, not “Same as parent agent”. Turn off **Allow agents to choose models for Subagents**.
+2. **Install the plugin.** Go to **Plugins → Add plugin**, paste the GitHub address below into **Package name or address**, and confirm installation. Alternatively, extract the plugin ZIP from [Releases](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest) to a permanent location and enter the absolute path to the folder containing `package.json`.
+
+   ```text
+   https://github.com/MinXanadu/dsh-subagent-model-lock
+   ```
+
+3. **Optionally pin reasoning effort.** Open **Plugins → Subagent model lock** and check the provider and model. Leave **Model only (effort unlocked)** selected or pick a supported level. Changes save automatically.
 
 **Try it:** Start a new session, send the prompt below, then open the child session to check its model.
 
@@ -44,7 +49,7 @@ The lock applies to all sessions in the current DSH profile. It reads the defaul
 
 **Why did a task stop after I switched models?** A pending step may have already selected the previous route. The plugin blocks that request. Check the new model and effort, then create a new subagent.
 
-**No effort options?** Check the default model. If the catalog failed to load, select **Retry**. If the model offers no levels, use **No lock (model only)**.
+**No effort options?** Check the default model. If the catalog failed to load, select **Retry**. If the model offers no levels, use **Model only (effort unlocked)**.
 
 **How do I undo this?** Disable the plugin to restore DSH routing. Your default model and selection settings remain unchanged. Do not enable another copy of this lock at the same time.
 

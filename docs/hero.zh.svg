@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+  <linearGradient id="sky" x2="1" y2="0.55"><stop stop-color="#080f24"/><stop offset=".6" stop-color="#101c3b"/><stop offset="1" stop-color="#0d2942"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#19d7d2" stop-opacity=".28"/><stop offset="1" stop-color="#1999ea" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#203e65"/><stop offset="1" stop-color="#112344"/></linearGradient>
+  <linearGradient id="rim" x2=".85" y2="1"><stop stop-color="#befff7"/><stop offset=".44" stop-color="#51dfde"/><stop offset="1" stop-color="#6696ff"/></linearGradient>
+  <linearGradient id="signal"><stop stop-color="#9d9cff"/><stop offset="1" stop-color="#55ffe0"/></linearGradient>
+  <pattern id="pins" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#90beed" opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="22" fill="url(#sky)"/>
+<rect x="540" width="660" height="400" rx="22" fill="url(#pins)"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <path d="M64 67h32" stroke="#64f2d8" stroke-width="4" stroke-linecap="round"/>
+  <text x="112" y="74" font-size="19" font-weight="700" letter-spacing="4" fill="#76eadf">DSH  /  PLUGIN</text>
+  <text x="60" y="176" font-size="76" font-weight="700" letter-spacing="-3" fill="#f7faff">强制锁定</text>
+  <text x="60" y="266" font-size="76" font-weight="700" letter-spacing="-3" fill="url(#rim)">子智能体模型</text>
+  <text x="66" y="339" font-size="23" fill="#b3cbe8">多条分支，同一个模型。</text>
+</g>
+<g transform="translate(556 20)">
+<circle cx="458" cy="180" r="180" fill="url(#halo)"/>
+<g fill="none" stroke="#65c4ec"><circle cx="458" cy="180" r="143" stroke-dasharray="2 9" opacity=".45"/><circle cx="458" cy="180" r="119" opacity=".2"/><circle cx="458" cy="180" r="100" stroke-dasharray="80 16 4 32" opacity=".48"/></g>
+<path d="M150 76h38c70 0 58 104 129 104h60M150 284h38c70 0 58-104 129-104h60M150 180h227" stroke="url(#signal)" stroke-width="4" fill="none"/>
+<g fill="#d3fffa" stroke="#21b3b8" stroke-width="3"><circle cx="308" cy="180" r="7"/><circle cx="198" cy="77" r="5"/><circle cx="198" cy="276" r="5"/></g>
+<g transform="translate(105 76)"><rect x="-45" y="-34" width="90" height="68" rx="22" fill="url(#glass)" stroke="#aeaaff" stroke-width="2"/><g fill="none" stroke="#aeaaff" stroke-width="4" stroke-linecap="round"><rect x="-22" y="-14" width="44" height="30" rx="11"/><path d="M0 -15v-7M-8 -2v6M8 -2v6"/></g></g>
+<g transform="translate(105 180)"><rect x="-45" y="-34" width="90" height="68" rx="22" fill="url(#glass)" stroke="#75c8ff" stroke-width="2"/><g fill="none" stroke="#75c8ff" stroke-width="4" stroke-linecap="round"><rect x="-22" y="-14" width="44" height="30" rx="11"/><path d="M0 -15v-7M-8 -2v6M8 -2v6"/></g></g>
+<g transform="translate(105 284)"><rect x="-45" y="-34" width="90" height="68" rx="22" fill="url(#glass)" stroke="#72f4d9" stroke-width="2"/><g fill="none" stroke="#72f4d9" stroke-width="4" stroke-linecap="round"><rect x="-22" y="-14" width="44" height="30" rx="11"/><path d="M0 -15v-7M-8 -2v6M8 -2v6"/></g></g>
+<g transform="translate(458 180)">
+  <rect x="-80" y="-80" width="160" height="160" rx="48" fill="#071d35" stroke="url(#rim)" stroke-width="3"/>
+  <rect x="-72" y="-72" width="144" height="144" rx="42" fill="url(#glass)"/>
+  <path d="M-24 -9v-15a24 24 0 0 1 48 0v15" stroke="#bbfff5" fill="none" stroke-width="10"/>
+  <rect x="-43" y="-14" width="86" height="65" rx="16" fill="url(#rim)"/>
+  <path d="M0 5v15m-19 11V18h38v13" fill="none" stroke="#0e3252" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

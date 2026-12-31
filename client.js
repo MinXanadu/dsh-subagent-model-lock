@@ -52,12 +52,13 @@ window.__ModuleLoader__.load({
             : !info ? t('无法读取此模型的推理等级。','Could not load reasoning levels for this model.')
             : stale ? t('此模型不支持已锁定的等级，请更换等级或选择「不强制」，否则请求会被阻止。','Unsupported lock. Change the level or remove the lock to avoid blocked requests.')
             : !efforts.length ? t('此模型未提供可选推理等级。','This model offers no selectable reasoning levels.')
+            : !state.writable ? t('当前设置适用于所有会话。','These settings apply across sessions.')
             : t('自动保存，适用于所有会话。修改后请新建子智能体。','Saved automatically across sessions. Start new subagents after changes.')
           return h('div',{style:{display:'grid',gap:8,fontSize:14,overflowWrap:'anywhere'}},
             h('label',{style:{display:'flex',alignItems:'center',justifyContent:'space-between',gap:10,flexWrap:'wrap'}},
               h('strong',null,t('强制推理等级','Lock reasoning effort')),
               h('select',{style:control,value,onChange:save,disabled:busy || !state.writable || (!value && !efforts.length)},
-                h('option',{value:''},t('不强制（仅锁定模型）','No lock (model only)')),
+                h('option',{value:''},t('不强制（仅锁定模型）','Model only (effort unlocked)')),
                 stale && h('option',{value,disabled:true},value),
                 efforts.map(item => h('option',{key:item.id,value:item.id},item.name || item.id)))),
             model && h('span',null,`${provider} / ${model}`),
