@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent model lock",
+    "description": "Set a default model in Plugins → Subagent and turn off agent model selection. Regular, forked and nested subagents in this profile use that model; the main agent is unaffected. Optionally lock reasoning effort below. Start new subagents after changes. Missing defaults, mismatched requests and standalone Codex delegation are blocked. Forks send inherited context to the selected provider. Disable the plugin to restore DSH routing.",
+    "detail": "docs/DETAIL.md"
+  }
+}
