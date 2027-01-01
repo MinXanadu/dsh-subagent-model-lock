@@ -1,18 +1,32 @@
-![Subagent Model Lock · Many branches. One model.](docs/hero.svg)
+<p align="center"><a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest"><img src="docs/hero.svg" width="100%" alt="Subagent Model Lock"></a></p>
 
-<div align="center">
+<h3 align="center">Copy this prompt and send it to your coding agent</h3>
 
-[简体中文](README.md)　·　**English**
+```text
+Guide me through installing Subagent Model Lock in DeepSeek Harness from the repository below.
+Keep my main model. Ask me which provider and model to pin, then verify with a checklist task.
+https://github.com/MinXanadu/dsh-subagent-model-lock
+```
 
-# Subagent Model Lock
+<p align="center"><sub>Enable the built-in Subagent plugin first · Forked context goes to the selected provider</sub></p>
 
-**Pin every subagent to one model without changing the main agent.**
+<p align="center">
+  <a href="https://github.com/MinXanadu/dsh-subagent-model-lock/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/dsh-subagent-model-lock" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/dsh-subagent-model-lock" alt="Release"></a>
+  <img src="https://img.shields.io/badge/DSH-Subagent-blue" alt="DeepSeek Harness">
+</p>
 
-[Download](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest)　 ·　 [Quick start](#quick-start)　 ·　 [Troubleshooting](#troubleshooting)
+<p align="center"><a href="README.md">简体中文</a> | English &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest">Download</a></strong> &nbsp; · &nbsp; <a href="#quick-start">Quick start</a> · <a href="#troubleshooting">Troubleshooting</a></p>
 
-</div>
+<p align="center">If you find Subagent Model Lock useful, give it a ★ on GitHub.</p>
 
-A community plugin for **DeepSeek Harness (DSH)**. Plan with model A, then use model B for code reviews, documentation and any work those reviewers delegate. A new branch won’t silently switch back to A.
+## What Subagent Model Lock is
+
+Keep model A for planning and give model B the code review. If the reviewer delegates part of the work, that subagent also uses B.
+
+This DeepSeek Harness community plugin checks the provider and model for each subagent. You can also pin reasoning effort. If a step conflicts with your selection, the plugin blocks the request.
+
+## Which sessions use the lock?
 
 | Task | With the lock enabled |
 | :--- | :--- |

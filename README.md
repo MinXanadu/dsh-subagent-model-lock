@@ -1,18 +1,32 @@
-![强制子智能体模型 · 多条分支，一个模型](docs/hero.zh.svg)
+<p align="center"><a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest"><img src="docs/hero.zh.svg" width="100%" alt="强制子智能体模型"></a></p>
 
-<div align="center">
+<h3 align="center">复制这段话，发给你的编程助手</h3>
 
-**简体中文**　·　[English](README.en.md)
+```text
+请按以下仓库指导我在 DeepSeek Harness 中安装强制子智能体模型插件。
+保留主模型，先让我选择子智能体的服务商和模型，再用一个清单任务验证。
+https://github.com/MinXanadu/dsh-subagent-model-lock
+```
 
-# 强制子智能体模型
+<p align="center"><sub>需启用内置子智能体插件 · 分叉上下文会发送给所选服务商</sub></p>
 
-**主智能体照常工作。每个子智能体都用你指定的模型。**
+<p align="center">
+  <a href="https://github.com/MinXanadu/dsh-subagent-model-lock/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/dsh-subagent-model-lock" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/dsh-subagent-model-lock" alt="Release"></a>
+  <img src="https://img.shields.io/badge/DSH-Subagent-blue" alt="DeepSeek Harness">
+</p>
 
-[下载插件](https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest)　 ·　 [快速开始](#快速开始)　 ·　 [常见问题](#常见问题)
+<p align="center">简体中文 | <a href="README.en.md">English</a> &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/dsh-subagent-model-lock/releases/latest">下载插件</a></strong> &nbsp; · &nbsp; <a href="#快速开始">快速开始</a> · <a href="#常见问题">常见问题</a></p>
 
-</div>
+<p align="center">如果这个项目对你有帮助，欢迎点亮右上角的 ★ Star。</p>
 
-这是一个适用于 **DeepSeek Harness（DSH）** 的社区插件。比如，你可以让主智能体用模型 A 做规划，把代码检查、文档整理和它们继续拆出的任务都交给模型 B。换了分支，也不会悄悄切回 A。
+## 强制子智能体模型是什么？
+
+主智能体用模型 A 规划，代码审查交给模型 B。审查任务再派出的子智能体，也会用 B。
+
+这个 DeepSeek Harness 社区插件会核对子智能体的服务商和模型。你也可以锁定推理等级。设置不匹配时，插件会在请求发出前拦截任务。
+
+## 哪些会话会被锁定？
 
 | 任务类型 | 启用后的行为 |
 | :--- | :--- |
